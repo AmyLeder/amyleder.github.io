@@ -36,8 +36,8 @@ strong{font-weight:650}
 /* ---------- title block hero ---------- */
 .hero{background:var(--sheet);border-bottom:1px solid var(--rule)}
 .hero-inner{max-width:1180px;margin:0 auto;padding:3.5rem 1.5rem 2.5rem}
-.hero h1{font-size:clamp(2.4rem,6vw,4.6rem);font-weight:800;font-stretch:72%;letter-spacing:-.01em;max-width:14ch}
-.hero .lede{font-size:1.25rem;line-height:1.55;max-width:38rem;margin-top:1.25rem;color:var(--ink)}
+.hero h1{font-size:clamp(2.4rem,6vw,4.6rem);font-weight:800;font-stretch:72%;letter-spacing:-.01em;max-width:none;text-align:center;text-wrap:balance}
+.hero .lede{font-size:1.25rem;line-height:1.55;max-width:42rem;margin:1.25rem auto 0;text-align:center;text-wrap:balance;color:var(--ink)}
 .profile{margin:2.5rem 0 0;border:1px solid var(--rule);background:
   linear-gradient(var(--paper) 1px,transparent 1px) 0 0/24px 24px,
   linear-gradient(90deg,var(--paper) 1px,transparent 1px) 0 0/24px 24px,var(--sheet)}
@@ -157,15 +157,15 @@ footer .foot{max-width:1180px;margin:0 auto;padding:1.5rem;font-size:.9rem;color
         <!-- track -->
         <path d="M170 176 L652 303 Q 712 320 772 320 L873 320 L873 334 L772 334 Q 712 334 650 317 L170 190 Z" fill="#E2C79A" stroke="#1F2A33" stroke-width="1.5"/>
         <!-- pin holder -->
+        <rect x="141" y="22" width="22" height="4" fill="#5D6873" stroke="#1F2A33" stroke-width=".8"/>
         <rect x="148" y="14" width="8" height="336" fill="#FFFFFF" stroke="#1F2A33" stroke-width="1.5"/>
         <path d="M148 62 L148 350 L124 350 Z" fill="#FFFFFF" stroke="#1F2A33" stroke-width="1"/>
-        <circle cx="152" cy="24" r="2.5" fill="#1F2A33"/>
         <!-- string -->
-        <path d="M154 24 C 175 70, 190 120, 205 152" fill="none" stroke="#5D6873" stroke-width="1.2" stroke-dasharray="3 3"/>
+        <path d="M163 25 C 180 70, 192 120, 205 152" fill="none" stroke="#5D6873" stroke-width="1.2" stroke-dasharray="3 3"/>
         <!-- input ball -->
-        <circle cx="105" cy="24" r="15" fill="#FFFFFF" stroke="#1F2A33" stroke-width="1.5"/>
-        <line x1="60" y1="24" x2="84" y2="24" stroke="#1F2A33" stroke-width="1.2"/>
-        <path d="M84 20 L92 24 L84 28 Z" fill="#1F2A33"/>
+        <circle cx="118" cy="24" r="15" fill="#FFFFFF" stroke="#1F2A33" stroke-width="1.5"/>
+        <line x1="60" y1="24" x2="80" y2="24" stroke="#1F2A33" stroke-width="1.2"/>
+        <path d="M80 20 L88 24 L80 28 Z" fill="#1F2A33"/>
         <text x="22" y="58" font-size="12" fill="#5D6873">Input from</text>
         <text x="22" y="73" font-size="12" fill="#5D6873">stage 16:</text>
         <text x="22" y="88" font-size="12" fill="#5D6873">113 g ball</text>
@@ -201,7 +201,7 @@ footer .foot{max-width:1180px;margin:0 auto;padding:1.5rem;font-size:.9rem;color
         <text x="164" y="12" font-size="13" fill="#1F2A33">Pin at 272 mm</text>
       </svg>
     </div>
-    <p style="font-size:.85rem;color:var(--graphite);margin:.5rem 0 1rem">Simplified side view drawn from Design 3.0 dimensions.</p>
+    <p style="font-size:.85rem;color:var(--graphite);margin:.5rem 0 1rem;text-align:center">Simplified side view drawn from Design 3.0 dimensions.</p>
     <div class="titleblock" style="border-top:1px solid var(--ink)">
       <div><span>Designer</span><b>Amy Leder</b></div>
       <div><span>Course</span><b>ME 382, Oregon State University</b></div>

@@ -257,8 +257,8 @@ footer .foot{max-width:1180px;margin:0 auto;padding:1.5rem;font-size:.9rem;color
   <article class="element" id="A">
     <h3><span class="tag">A</span>The problem</h3>
     <div class="prose">
-      <p>The class is building one Rube Goldberg machine with 49 stages, and every stage is designed by a different student. My job was stage 17. It has to take the output of Emma Nilsson's stage (16) and turn it into a reliable input for Vincent Davis's stage (18). If my stage fails, every stage after it stops too.</p>
-      <p>Emma's stage outputs a 25.4&nbsp;mm, 113.4&nbsp;g ball rolling horizontally at about 0.4&nbsp;m/s, about 10.7&nbsp;in (272&nbsp;mm) above the table. All of the energy for my stage has to come from that ball. The course also required at least one mechatronic function, meaning something that takes in electrical energy and converts it into something else. Since this course is fully online through Ecampus, everything had to be designed in CAD and analyzed on paper instead of built and tuned by trial and error.</p>
+      <p>The class is building one Rube Goldberg machine with 49 stages, and every stage is designed by a different student. I designed stage 17, which has to take the output of Emma Nilsson's stage (16) and turn it into a reliable input for Vincent Davis's stage (18). If my stage fails, every stage after it stops too.</p>
+      <p>Emma's stage outputs a 25.4&nbsp;mm, 113.4&nbsp;g ball rolling horizontally at about 0.4&nbsp;m/s, about 10.7&nbsp;in (272&nbsp;mm) above the table. That ball is the only energy input to my stage. The course also required at least one mechatronic function, meaning something that takes in electrical energy and converts it into something else. Because the course is online, the design was developed in CAD and checked through analysis rather than physical trial and error.</p>
     </div>
 
     <h4>Stakeholders</h4>
@@ -270,21 +270,21 @@ footer .foot{max-width:1180px;margin:0 auto;padding:1.5rem;font-size:.9rem;color
         <tr><td>Primary</td><td>Vincent Davis (stage 18)</td><td>A known output force and position. All three of his concepts list "need F<sub>truck</sub>" as an open analysis.</td><td>His Module 6 design review post</td></tr>
         <tr><td>Primary</td><td>Dr. Kang (instructor, technical stakeholder)</td><td>Meets the project requirements, including one mechatronic function</td><td>Module project pages, email on Nov 16</td></tr>
         <tr><td>Primary</td><td>Me, as designer and maker</td><td>Something I can realistically design, print and analyze within the term</td><td>HMW1 goal-setting</td></tr>
-        <tr><td>Secondary</td><td>The other 46 stage designers</td><td>My stage works every time so the chain doesn't stop</td><td>Course-wide machine order</td></tr>
+        <tr><td>Secondary</td><td>Other students in the class</td><td>Consistent operation so the machine doesn't stall at my stage</td><td>Course-wide machine order</td></tr>
         <tr><td>Secondary</td><td>Portfolio viewers and employers</td><td>A clear explanation of what the design does and why it works</td><td>Module 1 and 2 project pages</td></tr>
         <tr><td>Secondary</td><td>People who build Rube Goldberg machines (hobbyists, student contest teams)</td><td>Reliable, repeatable steps that finish quickly. Contest machines use 10 to 75 steps and have to finish within two minutes.</td><td><a href="https://en.wikipedia.org/wiki/Rube_Goldberg_Machine_Contest">Rube Goldberg Machine Contest rules</a></td></tr>
         <tr><td>Secondary</td><td>OSU Ecampus program</td><td>A project that can be completed successfully in an online course</td><td>Course structure</td></tr>
-        <tr><td>Tertiary</td><td>People in the testing space</td><td>Low speeds and low energy, nothing that can fly off the table</td><td>HMW2 stakeholder analysis</td></tr>
+        <tr><td>Tertiary</td><td>People in the testing space</td><td>Low speeds and energies, with no parts that can leave the table</td><td>HMW2 stakeholder analysis</td></tr>
         <tr><td>Tertiary</td><td>OSU safety and course requirements</td><td>Safe to build and test, low-voltage electronics only</td><td>HMW2 stakeholder analysis</td></tr>
       </tbody>
     </table></div>
-    <div class="prose"><p>Most of the needs came down to reliability at the input and output, safety, and keeping the project doable in an online class. I used those to set the requirements in Element C.</p></div>
+    <div class="prose"><p>The main needs were reliability at the input and output, safety, and feasibility within an online course. These drove the requirements in Element C.</p></div>
   </article>
 
   <article class="element" id="B">
     <h3><span class="tag">B</span>Similar products</h3>
     <div class="prose">
-      <p>My stage works a lot like a pinewood derby track, where a car is held at the top of a ramp, released, and detected at the bottom. Because of that, I looked at derby tracks and their electronics, wooden toy railways, and the chain-reaction steps I compared in HMW2.</p>
+      <p>My stage is functionally similar to a pinewood derby track: a vehicle is held at the top of a ramp, released, and detected at the bottom. I benchmarked derby tracks and their electronics, wooden toy railways, and the chain-reaction mechanisms from HMW2.</p>
     </div>
     <div class="table-wrap"><table>
       <thead><tr><th>Existing product</th><th>How it works</th><th>Strengths</th><th>Shortcomings</th></tr></thead>
@@ -313,14 +313,14 @@ footer .foot{max-width:1180px;margin:0 auto;padding:1.5rem;font-size:.9rem;color
     </table></div>
     <div class="prose">
       <p>Derby numbers come from typical race rules (<a href="https://scoutlife.org/hobbies-projects/pinewood-derby/157283/official-rules/">Scout Life</a>, <a href="https://docs.google.com/document/d/1QHyxOGTpHO9vXn2giFSUSWH5PCSx3adi/export?format=pdf">Sons of Liberty District rules</a>). The speed is my own calculation from the drop.</p>
-      <p>The main thing I got from the derby tracks is that a gravity release gives the same energy every run as long as the start is clean, so the release shouldn't depend on how hard it gets pushed. Derby gates are opened by a person, but in my design Emma's ball does that job, so I needed a release that takes almost no force. This is why I went with a sliding pin. The finish-line timers also showed that a break-beam sensor is a reliable way to detect a vehicle, so I used one for my mechatronic function.</p>
-      <p>None of these benchmarks do exactly what my stage needs to do. A derby track is about 15 times longer than my stage, and none of them start from a small rolling ball or have to hand off to another mechanism.</p>
+      <p>The derby tracks show that a gravity release delivers consistent energy as long as the release itself is clean, so the release should not depend on how hard it is pushed. Derby gates are opened by a person. In my design, Emma's ball fills that role, so the release needed to take very little force, which led to the sliding pin. The finish-line timers also showed that a break-beam sensor reliably detects a passing vehicle, so I used one for the mechatronic function.</p>
+      <p>None of the benchmarks solve my specific problem. A derby track is about 15 times longer than my stage, and none of them start from a small rolling ball or have to hand off to another mechanism.</p>
     </div>
   </article>
 
   <article class="element" id="C">
     <h3><span class="tag">C</span>Design requirements</h3>
-    <div class="prose"><p>I turned the stakeholder needs into ten measurable specs in HMW2 and weighted them in a House of Quality. Three of them turned out to conflict with each other once I had real numbers for my design, so they were revised later. I kept the original values in the table so the changes are easy to see.</p></div>
+    <div class="prose"><p>I turned the stakeholder needs into ten measurable specs in HMW2 and weighted them in a House of Quality. Three of them later conflicted with each other once I had real numbers, so I revised them. The original values are shown for comparison.</p></div>
     <div class="table-wrap"><table>
       <thead><tr><th>Need</th><th>Engineering spec</th><th>Direction</th><th class="num">Original target</th><th class="num">Final target</th><th>Why this target</th></tr></thead>
       <tbody>
@@ -431,7 +431,7 @@ footer .foot{max-width:1180px;margin:0 auto;padding:1.5rem;font-size:.9rem;color
     <div class="prose" style="margin-top:1.25rem">
       <p>The structure has eight interior subfunctions. One of them, <em>Convert electrical energy to acoustic energy</em>, takes in electrical energy as the course requires. In the final design it is carried by a speaker playing a train horn, but the function structure itself doesn't name any components.</p>
       <h4>How it changed</h4>
-      <p>My HMW3 function structure was drawn for an earlier trapdoor concept and had two problems. It had no electrical function, because I didn't realize the mechatronic requirement applied until later. And "Guide latch" and "Secure ball" named specific parts instead of flows. In the final version those became <em>Secure solid</em> and <em>Release solid</em>, so the structure would still be correct if the latch or pin were replaced by something else.</p>
+      <p>My HMW3 function structure was drawn for an earlier trapdoor concept and had two problems. It had no electrical function, because I didn't realize the mechatronic requirement applied until later. Also, "Guide latch" and "Secure ball" named specific parts instead of flows. In the final version those became <em>Secure solid</em> and <em>Release solid</em>, so the structure would still be correct if the latch or pin were replaced by something else.</p>
     </div>
     <details>
       <summary>Original HMW3 function structure</summary>
@@ -447,7 +447,7 @@ footer .foot{max-width:1180px;margin:0 auto;padding:1.5rem;font-size:.9rem;color
   <article class="element" id="E">
     <h3><span class="tag">E</span>Concept generation and selection</h3>
     <div class="prose">
-      <p>The concepts came out of a set-based process run across the whole class. I sketched nine concepts for three possible inputs and three possible outputs, picked the most promising output, then developed three detailed devices for the one input I was actually given.</p>
+      <p>Concepts were generated through a class-wide set-based design process. I sketched nine concepts for three possible inputs and three possible outputs, picked the most promising output, then developed three detailed devices for the input I was assigned.</p>
     </div>
 
     <h4>Morphology</h4>
@@ -492,7 +492,7 @@ footer .foot{max-width:1180px;margin:0 auto;padding:1.5rem;font-size:.9rem;color
     </div>
     <div class="prose">
       <p>I posted all three in the Module 6 design review. Emma said concept 1 was the most sound because it depends the least on her input being consistent. That matched my reasoning, so I moved forward with the train track. The trapdoor needed its door to release cleanly every time, and the swinging ball had to hit the same spot on every swing.</p>
-      <p>One input value changed along the way. My early concepts assumed a 12.7&nbsp;mm input ball, and Emma's final output was a 25.4&nbsp;mm, 113.4&nbsp;g ball. A pin release doesn't care much about ball size, which was one more reason to keep it.</p>
+      <p>One input value changed along the way. My early concepts assumed a 12.7&nbsp;mm input ball, and Emma's final output was a 25.4&nbsp;mm, 113.4&nbsp;g ball. A pin release is largely insensitive to ball size, which was another reason to keep it.</p>
     </div>
   </article>
 
@@ -513,8 +513,8 @@ footer .foot{max-width:1180px;margin:0 auto;padding:1.5rem;font-size:.9rem;color
     <div class="prose">
       <p>My HMW5 sheet used 250&nbsp;g for the train, which was a placeholder before I picked a real train. Once I chose a BRIO train that matched my track, its actual mass was 60&nbsp;g, and the numbers above use that. The train still meets the requirement, with 0.013&nbsp;J to spare under ideal conditions.</p>
       <h4>Review of the analysis</h4>
-      <p>Emma reviewed this analysis in the Module 6 design review. She pointed out that a = g sin θ treats the train like a block sliding on a frictionless ramp, while real wheels have rotational inertia and axle friction, so the real acceleration will be lower. After looking into it, I agree. I kept 1.45&nbsp;m/s as the ideal upper limit and made measuring the real speed the main test in Element I. Dr. Kang reviewed the analysis when grading HMW5 and didn't flag any problems.</p>
-      <p>Only one other student reviewed my work. I posted for review in Module 6, but Vincent didn't respond, so this element has one peer review instead of the two the rubric asks for.</p>
+      <p>Emma reviewed this analysis in the Module 6 design review. She pointed out that a = g sin θ treats the train like a block sliding on a frictionless ramp, while real wheels have rotational inertia and axle friction, so the real acceleration will be lower. I agree with this. I kept 1.45&nbsp;m/s as the ideal upper limit and made measuring the real speed the main test in Element I. Dr. Kang reviewed the analysis when grading HMW5 with no corrections.</p>
+      <p>Emma was the only student who reviewed my analysis in the Module 6 design review, so this element has one peer review instead of the two the rubric asks for.</p>
     </div>
   </article>
 </section>
@@ -591,7 +591,7 @@ footer .foot{max-width:1180px;margin:0 auto;padding:1.5rem;font-size:.9rem;color
         <tr><td>1. Output energy</td><td>PE = mgh = 0.060 × 9.81 × 0.1072<br>W<sub>req</sub> = 2 N × 0.025 m</td><td class="num">0.063 J<br>0.050 J</td><td>0.013&nbsp;J margin, so friction can take up to 20.7% before the output falls short</td></tr>
         <tr><td>2. Pin release force</td><td>F = μN = 0.5 × 0.15 N<br>W = 0.075 × 0.004 m</td><td class="num">0.075 N<br>0.0003 J</td><td>Far under the 10&nbsp;N limit. μ&nbsp;=&nbsp;0.5 is for printed PLA on PLA (Fidan et al., 2025). The final stainless pin in PETG should slide more easily, so this estimate is conservative.</td></tr>
         <tr><td>3. Input energy</td><td>KE = ½ × 0.1134 × 0.4²</td><td class="num">0.0091 J</td><td>Emma's ball brings about 30 times the energy the pin needs</td></tr>
-        <tr><td>4. Curve transition</td><td>a<sub>c</sub> = v²/r = 1.45² / 0.400<br>F<sub>c</sub> = 0.060 × 5.26</td><td class="num">5.26 m/s²<br>0.315 N</td><td>The curve bends upward, so this force presses the train into the track instead of lifting it. The 400&nbsp;mm radius stays.</td></tr>
+        <tr><td>4. Curve transition</td><td>a<sub>c</sub> = v²/r = 1.45² / 0.400<br>F<sub>c</sub> = 0.060 × 5.26</td><td class="num">5.26 m/s²<br>0.315 N</td><td>The curve bends upward, so this force presses the train into the track instead of lifting it. The 400&nbsp;mm radius was kept.</td></tr>
         <tr><td>5. Travel time</td><td>t = √(2L/a), L = 0.42 m, a = 2.51 m/s², plus 0.18 m at 1.45 m/s</td><td class="num">0.70 s</td><td>Much faster than the original 5–15&nbsp;s target. See Element I.</td></tr>
         <tr><td>6. Sensor detection</td><td>t = train length / speed = 0.065 / 1.45</td><td class="num">45 ms</td><td>The 35&nbsp;mm-tall train always blocks the beam 8&nbsp;mm above the track, for far longer than the Arduino needs to detect it</td></tr>
       </tbody>
@@ -632,7 +632,7 @@ footer .foot{max-width:1180px;margin:0 auto;padding:1.5rem;font-size:.9rem;color
     <div class="prose" style="margin-top:1rem">
       <p>The average output force over 25&nbsp;mm is the train's energy at the bottom divided by 0.025&nbsp;m. Every percent of energy lost to friction lowers it in a straight line, and the design passes as long as less than 20.7% of the energy is lost.</p>
       <h4>Overall</h4>
-      <p>The input side has a lot of margin: the ball delivers 30 times the energy the pin needs. The output side is tighter, and its margin depends on wheel friction, which I can't calculate from the CAD. That is the main reason the testing plan in Element I centers on measuring the train's speed. The analysis also showed that my speed and timing specs conflicted with the force spec, so I ended up revising those specs.</p>
+      <p>The input has a large margin: the ball delivers 30 times the energy the pin needs. The output side is tighter, and its margin depends on wheel friction, which I can't calculate from the CAD. That is the main reason the testing plan in Element I centers on measuring the train's speed. The analysis also showed that my speed and timing specs conflicted with the force spec, so I ended up revising those specs.</p>
     </div>
   </article>
 
@@ -677,7 +677,7 @@ footer .foot{max-width:1180px;margin:0 auto;padding:1.5rem;font-size:.9rem;color
       <div class="inner prose">
         <p><strong>Model.</strong> A spring that takes 2&nbsp;N to compress 25&nbsp;mm has k = 80&nbsp;N/m. With 0.063&nbsp;J, the train compresses it x = √(2E/k) = 39.7&nbsp;mm.</p>
         <p><strong>Procedure.</strong> Mount an 80&nbsp;N/m spring with a flat pad at the end of the track. Run the train 10 times and measure maximum compression from video.</p>
-        <p><strong>Pass if</strong> compression is at least 25&nbsp;mm every run. The spring stands in for stage 18, because Vincent never confirmed what his mechanism needs.</p>
+        <p><strong>Pass if</strong> compression is at least 25&nbsp;mm every run. The spring stands in for stage 18, since its final input requirements weren't available when I designed my stage.</p>
       </div>
     </details>
     <details>
@@ -720,30 +720,28 @@ footer .foot{max-width:1180px;margin:0 auto;padding:1.5rem;font-size:.9rem;color
 
   <article class="element" id="J">
     <h3><span class="tag">J</span>External evaluation</h3>
-    <div class="prose"><p>My design was evaluated by my neighboring stage designers and by Dr. Kang across Modules 4, 6 and 8. The table shows what each person said and what I changed because of it.</p></div>
+    <div class="prose"><p>Feedback came from Emma (stage 16), Vincent's posted design (stage 18) and Dr. Kang across Modules 4, 6 and 8. The table summarizes each piece of feedback and how I responded.</p></div>
     <div class="table-wrap"><table>
       <thead><tr><th>Evaluator</th><th>Module</th><th>What they said</th><th>What I did</th></tr></thead>
       <tbody>
-        <tr><td>Dr. Kang (instructor)</td><td>4</td><td>My morphology matrix listed whole mechanisms. Each row should be a subfunction with seed solutions that get combined into concepts.</td><td>Rebuilt the matrix by subfunction (Element E)</td></tr>
+        <tr><td>Dr. Kang (instructor), HMW4 grading comment</td><td>4</td><td>My morphology matrix listed whole mechanisms. Each row should be a subfunction with seed solutions that get combined into concepts.</td><td>Rebuilt the matrix by subfunction (Element E)</td></tr>
         <tr><td>Emma Nilsson (stage 16)</td><td>6</td><td>Concept 1 is the most sound because it depends least on her input being consistent.</td><td>Chose the train track</td></tr>
         <tr><td>Emma Nilsson (stage 16)</td><td>6</td><td>a = g sin θ treats the train as a frictionless sliding block. Wheel inertia and axle friction will slow it down. She suggested a steeper or taller ramp if I needed more momentum.</td><td>Used 1.45&nbsp;m/s as the ideal upper limit, found the 20.7% friction limit, and made the speed measurement the main physical test (Elements H and I)</td></tr>
         <tr><td>Emma Nilsson (stage 16)</td><td>6</td><td>Her ball comes out horizontally at about 10.7&nbsp;in. I had assumed it would be within about 8&nbsp;in of the table.</td><td>Extended the pin holder to 280&nbsp;mm with the pin at 272&nbsp;mm and merged it with its mount (Design 2.0)</td></tr>
-        <tr><td>Vincent Davis (stage 18)</td><td>6</td><td>No reply. His posted concepts all list "need F<sub>truck</sub>" as an open analysis, and his lever ratio is adjustable.</td><td>Posted my output and contacted him directly. Sized my output to my own 2&nbsp;N spec and noted the mismatch below.</td></tr>
-        <tr><td>Dr. Kang (instructor)</td><td>8</td><td>The mechatronic component doesn't have to drive the main chain. It can be a by-product or a separate, complementary action.</td><td>Added the IR break-beam and train horn as a complementary action (Element D)</td></tr>
+        <tr><td>Vincent Davis (stage 18)</td><td>6</td><td>His posted concepts all list "need F<sub>truck</sub>" as an open analysis, and his lever ratio is adjustable.</td><td>Posted my output (train mass, speed, exit height and 2&nbsp;N force) in the design review so it could be used to size his lever. Sized my output to my own 2&nbsp;N spec and noted the mass change below.</td></tr>
+        <tr><td>Dr. Kang (instructor), email on Nov 16</td><td>8</td><td>The mechatronic component doesn't have to drive the main chain. It can be a by-product or a separate, complementary action.</td><td>Added the IR break-beam and train horn as a complementary action (Element D)</td></tr>
       </tbody>
     </table></div>
     <div class="prose">
-      <p>Emma's comment about my acceleration calculation ended up being the most useful feedback I got. Wheel friction was the one thing my analysis couldn't account for, so it became the main focus of my testing plan.</p>
-      <p>When I posted my output for Vincent, I described a 250&nbsp;g train. Once I picked the actual BRIO train it was 60&nbsp;g, so my real output is about a quarter of the energy I described. It still meets my 2&nbsp;N spec, and his adjustable lever ratio can be tuned to what actually arrives, but anyone comparing our pages should use the 60&nbsp;g numbers.</p>
+      <p>Emma's comment on my acceleration calculation was the most useful feedback I received. Wheel friction was the one thing my analysis couldn't account for, so it became the main focus of my testing plan.</p>
+      <p>When I posted my output for Vincent, I described a 250&nbsp;g train. Once I picked the actual BRIO train it was 60&nbsp;g, so my real output is about a quarter of the energy I described. It still meets my 2&nbsp;N spec, and his adjustable lever ratio can be tuned to what actually arrives, but the 60&nbsp;g values on this page are the current ones.</p>
     </div>
     <h4>Original feedback</h4>
     <div class="fig-row">
-      <figure><a href="images/Amy_Design_Review_Post_with_Emma_Feedback.png"><img src="images/Amy_Design_Review_Post_with_Emma_Feedback.png" alt="Screenshot of my Module 6 design review post with three concepts and Emma Nilsson's reply critiquing the acceleration calculation." loading="lazy"></a><figcaption>My Module 6 post and Emma's review</figcaption></figure>
-      <figure><a href="images/Amy_and_Emma_Interface_Discussion.png"><img src="images/Amy_and_Emma_Interface_Discussion.png" alt="Screenshot of my question to Emma about her output height and her answer of 10.7 inches, horizontal." loading="lazy"></a><figcaption>Agreeing on the input height with Emma</figcaption></figure>
-      <figure><a href="images/Amy_Message_to_Vincent.png"><img src="images/Amy_Message_to_Vincent.png" alt="Screenshot of my message to Vincent Davis describing my train output." loading="lazy"></a><figcaption>My message to Vincent (no reply)</figcaption></figure>
-      <figure><a href="images/Vincent_Design_Review_Post.png"><img src="images/Vincent_Design_Review_Post.png" alt="Screenshot of Vincent Davis's three concept sketches, each noting that the truck force is needed." loading="lazy"></a><figcaption>Vincent's concepts</figcaption></figure>
-      <figure><a href="images/Dr_Kang_HMW4_Feedback.png"><img src="images/Dr_Kang_HMW4_Feedback.png" alt="Screenshot of Dr. Kang's HMW4 comment about building the morphology matrix from subfunctions." loading="lazy"></a><figcaption>Dr. Kang's HMW4 feedback</figcaption></figure>
-      <figure><a href="images/Dr_Kang_Email_Mechatronic.png"><img src="images/Dr_Kang_Email_Mechatronic.png" alt="Screenshot of my email asking whether the mechatronic component can be a separate action, and Dr. Kang's reply that it can." loading="lazy"></a><figcaption>Email with Dr. Kang about the mechatronic requirement</figcaption></figure>
+      <figure><a href="images/Amy_Design_Review_Post_with_Emma_Feedback.png"><img src="images/Amy_Design_Review_Post_with_Emma_Feedback.png" alt="Screenshot of my Module 6 design review post with three concepts and Emma Nilsson's reply critiquing the acceleration calculation." loading="lazy"></a><figcaption><strong>My Module 6 post and Emma's review.</strong> I posted my three concepts (train track, trapdoor tower and swinging ball) with sketches and hand calculations. Emma recommended the train track because it depends least on her input being consistent, and pointed out that my acceleration calculation ignored wheel inertia and friction.</figcaption></figure>
+      <figure><a href="images/Amy_and_Emma_Interface_Discussion.png"><img src="images/Amy_and_Emma_Interface_Discussion.png" alt="Screenshot of my question to Emma about her output height and her answer of 10.7 inches, horizontal." loading="lazy"></a><figcaption><strong>Agreeing on the input height.</strong> I asked Emma how high her ball would be when it leaves her stage and whether it exits horizontally. She confirmed it leaves horizontally at about 10.7&nbsp;in, which set the 272&nbsp;mm pin height on my pin holder.</figcaption></figure>
+      <figure><a href="images/Amy_Message_to_Vincent.png"><img src="images/Amy_Message_to_Vincent.png" alt="Screenshot of my message to Vincent Davis describing my train output." loading="lazy"></a><figcaption><strong>My message to Vincent.</strong> I shared my output (train mass, about 1.45&nbsp;m/s, a 25&nbsp;mm exit height and a 2&nbsp;N design force) and asked which concept he was leaning toward so our stages would line up. The 250&nbsp;g train mass in this post was later updated to 60&nbsp;g.</figcaption></figure>
+      <figure><a href="images/Vincent_Design_Review_Post.png"><img src="images/Vincent_Design_Review_Post.png" alt="Screenshot of Vincent Davis's three concept sketches, each noting that the truck force is needed." loading="lazy"></a><figcaption><strong>Vincent's concepts.</strong> His three concepts are a powered arm, a lever tower and a transfer gate. All three list the force from my train as an open analysis, and the two lever designs use an adjustable arm ratio to tune their output.</figcaption></figure>
     </div>
   </article>
 
@@ -753,17 +751,16 @@ footer .foot{max-width:1180px;margin:0 auto;padding:1.5rem;font-size:.9rem;color
       <h4>Problem and requirements</h4>
       <p>I felt a bit blind at the start. I set my specs in Module 2 before I really understood how the project would play out, and three of them later turned out to conflict with each other. If I started over, I'd try to understand the whole project before setting parameters, especially what my neighbors were planning, since my input and output depended on them.</p>
       <h4>Generating a solution</h4>
-      <p>My first morphology matrix was built wrong, and I didn't see Dr. Kang's comment until weeks later, so I'm fixing it here in the portfolio instead. I also missed the mechatronic requirement until it was announced, which meant adding the sensor and horn late. Emailing Dr. Kang to ask what counted helped a lot, because it meant I didn't have to redesign my whole stage around a motor.</p>
+      <p>My first morphology matrix listed whole mechanisms instead of subfunctions, so I rebuilt it here using Dr. Kang's feedback. I also missed the mechatronic requirement until it was announced, which meant adding the sensor and horn late. Emailing Dr. Kang to ask what counted helped a lot, because it meant I didn't have to redesign my whole stage around a motor.</p>
       <h4>Detailed design</h4>
-      <p>The hardest part was dealing with changes coming from other people's designs. I assumed Emma's ball would come out within about 8&nbsp;in of the table, but it was 10.7&nbsp;in, so I had to rework the pin holder. What surprised me most was how many calculations it took and how connected they were. Raising the speed to meet the force requirement broke my speed limit. Slowing the train to meet my timing spec would have killed the output force. Changing the train from 250&nbsp;g to 60&nbsp;g changed almost every number.</p>
+      <p>The hardest part was dealing with changes coming from other people's designs. I assumed Emma's ball would come out within about 8&nbsp;in of the table, but it was 10.7&nbsp;in, so I had to rework the pin holder. What surprised me most was how many calculations it took and how connected they were. Raising the speed to meet the force requirement broke my speed limit. Slowing the train to meet my timing spec would have dropped the output force below spec. Changing the train from 250&nbsp;g to 60&nbsp;g changed almost every number.</p>
       <h4>Evaluation</h4>
-      <p>Working with Emma went well because we both shared real numbers. With Vincent, I posted my output and reached out, but never heard back, so I had to design to my own assumptions. I learned to write down the numbers I'm assuming so that anyone can check them later.</p>
-      <h4>Lessons for the next student</h4>
+      <p>Working with Emma went well because we both shared real numbers. With Vincent, I posted my output in the design review, but we never got to compare numbers directly, so I designed to my own assumptions. I learned to write down the numbers I'm assuming so that anyone can check them later.</p>
+      <h4>Advice for future students</h4>
       <ul>
         <li>Read ahead as far as you can. The later modules explain why the early specs matter.</li>
         <li>Start thinking about ideas early, before the homework that asks for them.</li>
         <li>Get actual numbers from your neighbors, like height, speed and mass, before you set your input and output requirements.</li>
-        <li>Check your Canvas comments every week. I missed feedback for weeks because I didn't.</li>
       </ul>
     </div>
   </article>
@@ -785,6 +782,29 @@ footer .foot{max-width:1180px;margin:0 auto;padding:1.5rem;font-size:.9rem;color
 
 <section class="phase" id="sources" aria-labelledby="sources-title">
   <div class="phase-head"><span class="phase-num" aria-hidden="true">&nbsp;</span><h2 id="sources-title">Sources</h2></div>
+  <h3 style="font-size:1.2rem;font-weight:700;font-stretch:90%;margin:0 0 .4rem">Materials and purchased parts</h3>
+  <div class="prose"><p>Sources and costs for every material and purchased part in the Design 3.0 BOM. Printed part costs are each part's share of the filament spool.</p></div>
+  <div class="table-wrap"><table>
+    <thead><tr><th>Material or part</th><th>Used for</th><th>Source and part number</th><th class="num">Cost</th></tr></thead>
+    <tbody>
+      <tr><td>PLA filament</td><td>Train track, four supports, two sensor mounts</td><td>Best Buy, SKU 12934330</td><td class="num">$13.10</td></tr>
+      <tr><td>PETG filament</td><td>Pin holder, string attachment peg</td><td>Micro Center, 503745</td><td class="num">$0.48</td></tr>
+      <tr><td>Stainless steel rod, 2&nbsp;mm</td><td>Release pin (turned to 1.8&nbsp;mm)</td><td>Zoro, G208398203</td><td class="num">$0.43</td></tr>
+      <tr><td>Nylon string</td><td>Holds the train at the top</td><td>Griffin, BN3525</td><td class="num">$5.19</td></tr>
+      <tr><td>BRIO train</td><td>Vehicle</td><td>BRIO, 33722</td><td class="num">$27.99</td></tr>
+      <tr><td>Arduino Nano</td><td>Reads the sensor, triggers the sound</td><td>Arduino, A000005</td><td class="num">$25.70</td></tr>
+      <tr><td>DFPlayer Mini</td><td>Plays the horn sound file</td><td>DFRobot, DFR0299</td><td class="num">$5.90</td></tr>
+      <tr><td>IR break-beam sensor pair</td><td>Detects the train</td><td>Adafruit, #2167</td><td class="num">$2.95</td></tr>
+      <tr><td>Speaker, 8&nbsp;Ω, 1&nbsp;W, 20&nbsp;mm</td><td>Horn sound</td><td>Unique Bargains (Walmart)</td><td class="num">$2.37</td></tr>
+      <tr><td>Micro SD card, 64&nbsp;MB</td><td>Stores the horn sound</td><td>Adafruit, #5249</td><td class="num">$3.50</td></tr>
+      <tr><td>Mini-B USB cable</td><td>Powers the Arduino</td><td>Adafruit, #260</td><td class="num">$3.95</td></tr>
+      <tr><td>5&nbsp;V, 1&nbsp;A USB power adapter</td><td>Power supply</td><td>Adafruit, #501</td><td class="num">$5.95</td></tr>
+      <tr><td>Jumper wires</td><td>Wiring</td><td>Adafruit, #153</td><td class="num">$4.95</td></tr>
+      <tr><td>1&nbsp;kΩ resistor</td><td>DFPlayer signal line</td><td>Adafruit, #4294</td><td class="num">$0.03</td></tr>
+      <tr><td><strong>Total</strong></td><td></td><td></td><td class="num"><strong>$102.49</strong></td></tr>
+    </tbody>
+  </table></div>
+  <h3 style="font-size:1.2rem;font-weight:700;font-stretch:90%;margin:1.5rem 0 .4rem">References</h3>
   <ol class="sources">
     <li>Fidan, et al. (2025). Sliding friction of 3D-printed PLA surfaces, coefficient range 0.37–0.75. Cited in HMW7.</li>
     <li>Rube Goldberg Machine Contest. <a href="https://en.wikipedia.org/wiki/Rube_Goldberg_Machine_Contest">Wikipedia</a>.</li>

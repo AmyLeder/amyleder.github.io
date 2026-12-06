@@ -138,7 +138,7 @@ footer .foot{max-width:1180px;margin:0 auto;padding:1.5rem;font-size:.9rem;color
 <header class="hero">
   <div class="hero-inner">
     <h1>Rube Goldberg Stage 17: Train Release</h1>
-    <p class="lede">Stage 17 of the ME 382 class-wide Rube Goldberg machine. A ball from the stage before mine knocks out a pin, which lets a 60&nbsp;g wooden train roll down a 3D-printed track and hit the next stage. When the train passes an infrared beam near the bottom, an Arduino plays a train horn.</p>
+    <p class="lede">Stage 17 of the ME 382 class-wide Rube Goldberg machine. A ball from the prior stage knocks out a pin, which lets a 60&nbsp;g wooden train roll down a 3D-printed track and hit the next stage. When the train passes an infrared beam near the end of the track, an Arduino plays a train horn.</p>
 
     <div class="profile" role="img" aria-label="Side profile of the train release assembly: a 280 mm pin holder at the left, a track that drops along a 14.8 degree incline, curves through a 400 mm radius, and ends in a flat section 25 mm above the table where the train exits.">
       <svg viewBox="0 0 1000 400" xmlns="http://www.w3.org/2000/svg" font-family="Archivo Variable, Archivo, Arial, sans-serif">
@@ -156,12 +156,12 @@ footer .foot{max-width:1180px;margin:0 auto;padding:1.5rem;font-size:.9rem;color
         </g>
         <!-- track -->
         <path d="M170 176 L652 303 Q 712 320 772 320 L873 320 L873 334 L772 334 Q 712 334 650 317 L170 190 Z" fill="#E2C79A" stroke="#1F2A33" stroke-width="1.5"/>
+        <!-- string -->
+        <path d="M142 25 C 160 70, 190 120, 205 152" fill="none" stroke="#5D6873" stroke-width="1.2" stroke-dasharray="3 3"/>
         <!-- pin holder -->
         <rect x="141" y="22" width="22" height="4" fill="#5D6873" stroke="#1F2A33" stroke-width=".8"/>
         <rect x="148" y="14" width="8" height="336" fill="#FFFFFF" stroke="#1F2A33" stroke-width="1.5"/>
         <path d="M148 62 L148 350 L124 350 Z" fill="#FFFFFF" stroke="#1F2A33" stroke-width="1"/>
-        <!-- string -->
-        <path d="M163 25 C 180 70, 192 120, 205 152" fill="none" stroke="#5D6873" stroke-width="1.2" stroke-dasharray="3 3"/>
         <!-- input ball -->
         <circle cx="118" cy="24" r="15" fill="#FFFFFF" stroke="#1F2A33" stroke-width="1.5"/>
         <line x1="60" y1="24" x2="80" y2="24" stroke="#1F2A33" stroke-width="1.2"/>
@@ -257,12 +257,12 @@ footer .foot{max-width:1180px;margin:0 auto;padding:1.5rem;font-size:.9rem;color
   <article class="element" id="A">
     <h3><span class="tag">A</span>The problem</h3>
     <div class="prose">
-      <p>The class is building one Rube Goldberg machine with 49 stages, and every stage is designed by a different student. I designed stage 17, which has to take the output of Emma Nilsson's stage (16) and turn it into a reliable input for Vincent Davis's stage (18). If my stage fails, every stage after it stops too.</p>
-      <p>Emma's stage outputs a 25.4&nbsp;mm, 113.4&nbsp;g ball rolling horizontally at about 0.4&nbsp;m/s, about 10.7&nbsp;in (272&nbsp;mm) above the table. That ball is the only energy input to my stage. The course also required at least one mechatronic function, meaning something that takes in electrical energy and converts it into something else. Because the course is online, the design was developed in CAD and checked through analysis rather than physical trial and error.</p>
+      <p>The class is building a Rube Goldberg machine with 49 stages, with every stage designed by a different student. I designed stage 17, which has to take the output of Emma Nilsson's stage (16) and turn it into a reliable input for Vincent Davis's stage (18). If my stage fails, every stage after it stops too.</p>
+      <p>Emma's stage outputs a 25.4&nbsp;mm, 113.4&nbsp;g ball rolling horizontally at about 0.4&nbsp;m/s, about 10.7&nbsp;in (272&nbsp;mm) above the table. That ball is the only energy input to my stage. The course also required at least one mechatronic function. Because the course is online, the design was developed in CAD and checked through analysis rather than physical trial and error.</p>
     </div>
 
     <h4>Stakeholders</h4>
-    <div class="prose"><p>My first stakeholder list in HMW2 only covered people inside the course. The Module 2 project page pointed out that this portfolio is public, so I added the people who might read it and people who build Rube Goldberg machines outside of class.</p></div>
+    <div class="prose"><p>My first stakeholder list in HMW2 only covered people inside the course. The Module 2 project page pointed out that this portfolio is public, so I added people who might read it and people who build Rube Goldberg machines outside of class.</p></div>
     <div class="table-wrap"><table>
       <thead><tr><th>Tier</th><th>Stakeholder</th><th>What they need from my stage</th><th>How I found out</th></tr></thead>
       <tbody>
